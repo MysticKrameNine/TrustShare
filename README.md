@@ -35,12 +35,3 @@ Planned:
 > - Postgres: proven, supports structured data & JSON.  
 > - Cryptography: industry-standard AES-GCM.  
 > - Docker: reproducible dev environment, easy to share.  
-
----
-
-## 🚀 Getting Started
-
-### 1. Clone repo
-```bash
-git clone https://github.com/<your-username>/pass_manager.git
-cd pass_manager
